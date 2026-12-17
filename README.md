@@ -4,15 +4,15 @@
   <img src="docs/icon.png" width="128" alt="Uyghur Fonts icon">
 </p>
 
-一个离线的 Android 维吾尔字体浏览器，内置 [UyCode/uyfonts](https://github.com/UyCode/uyfonts) 仓库中的 **181 种维吾尔字体**（170 TTF + 11 OTF，UKIJ、ALKATIP 及其他），打开即可用统一示例文字实时预览每种字体的效果。
+一个离线的 Android 维吾尔字体浏览器，内置 [UyCode/uyfonts](https://github.com/UyCode/uyfonts) 仓库中的 **177 种维吾尔字体**（167 TTF + 10 OTF，UKIJ、ALKATIP 及其他），打开即可用统一示例文字实时预览每种字体的效果。
 
-An offline Android font browser for Uyghur typefaces, bundling all 181 fonts (170 TTF + 11 OTF) from [UyCode/uyfonts](https://github.com/UyCode/uyfonts) — UKIJ, ALKATIP and others. UI available in Simplified Chinese and English.
+An offline Android font browser for Uyghur typefaces, bundling 177 fonts (167 TTF + 10 OTF) from [UyCode/uyfonts](https://github.com/UyCode/uyfonts) — UKIJ, ALKATIP and others. UI available in Simplified Chinese and English.
 
 ## 下载
 
 - **Release**：<https://github.com/alimjan3x/uyfonts-android/releases/latest>
-- 文件名：`UyghurFonts-v1.0.1.apk`
-- 包名 `com.alimjan3x.uyfonts` · version 1.0.1 · 最低 Android 7.0 (API 24) · 约 42 MB（字体全部内置，无需联网）
+- 文件名：`UyghurFonts-v1.0.2.apk`
+- 包名 `com.alimjan3x.uyfonts` · version 1.0.2 · 最低 Android 7.0 (API 24) · 约 42 MB（字体全部内置，无需联网）
 
 ## 功能
 
@@ -32,7 +32,7 @@ An offline Android font browser for Uyghur typefaces, bundling all 181 fonts (17
 
 ## 安装
 
-1. 从 Releases 下载 `UyghurFonts-v1.0.1.apk`
+1. 从 Releases 下载 `UyghurFonts-v1.0.2.apk`
 2. 允许「安装未知来源应用」后安装
 3. 本 APK 使用自签名证书，与未来官方/其他渠道签名不同，无法覆盖安装
 
@@ -65,7 +65,7 @@ echo "sdk.dir=/path/to/android-sdk" > local.properties
 
 ```
 app/src/main/
-├── assets/fonts/                 # 181 个内置字体 (ttf/otf)
+├── assets/fonts/                 # 177 个内置字体 (ttf/otf)
 ├── assets/licenses/              # 上游 uyfonts MIT 许可
 ├── java/com/alimjan3x/uyfonts/
 │   ├── MainActivity.java         # 列表、搜索、筛选
