@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ئۇيغۇر خەتلىرى</string>
+    <string name="search_hint">خەت نۇسخىسى ئىزدەش</string>
+    <string name="filter_all">ھەممىسى</string>
+    <string name="filter_ukij">UKIJ</string>
+    <string name="filter_alkatip">ALKATIP</string>
+    <string name="filter_other">باشقىلار</string>
+    <string name="count_fonts">%1$d خەت نۇسخىسى</string>
+    <string name="preview_sample_short">ئۇيغۇرچە خەت نۇسخىلىرى</string>
+    <string name="preview_sample">ئۇيغۇر تىلى ۋە خەت نۇسخىلىرى\nئەسسالامۇ ئەلەيكۇم، بۇ بىر سىناق جۈملىسى.</string>
+    <string name="sample_hint">كۆرۈش تېكىستىنى كىرگۈزۈڭ</string>
+    <string name="font_size">خەت چوڭلۇقى</string>
+    <string name="dark_preview">قاراڭغۇ ئالدىن كۆرۈنۈش</string>
+    <string name="alphabet_title">ئېلىپبە</string>
+    <string name="alphabet">ئا ئە ب پ ت ج چ خ د ر ز ژ س ش غ ف ق ك گ ڭ ل م ن ھ و ۇ ۋ ې ى ي</string>
+    <string name="font_info_title">خەت نۇسخىسى ئۇچۇرى</string>
+    <string name="info_file">ھۆججەت</string>
+    <string name="info_format">فورمات</string>
+    <string name="info_size">چوڭلۇقى</string>
+    <string name="info_source">مەنبەسى</string>
+    <string name="export_font">چىقىرىش</string>
+    <string name="share_font">ھەمبەھىرلەش</string>
+    <string name="export_done">چىقىرىلدى: %1$s</string>
+    <string name="export_failed">چىقىرىش مەغلۇپ بولدى</string>
+    <string name="share_failed">ھەمبەھىرلەش مەغلۇپ بولدى</string>
+    <string name="load_failed">بۇ خەت نۇسخىسىنى ئوقۇش مەغلۇپ بولدى</string>
+    <string name="about_title">ھەققىدە</string>
+    <string name="about_message">ئۇيغۇر خەتلىرى — ئۇيغۇرچە خەت نۇسخىلىرىنى ئۆففىيلىن كۆرۈش، ئۆزىڭىزنىڭ تېكىستىڭىز بىلەن سىناش ۋە خەت نۇسخىسى ھۆججىتىنى چىقىرىش ياكى ھەمبەھىرلەش قورالى.\n\nخەت نۇسخىسى مەنبەسى: github.com/UyCode/uyfonts (MIT لىتسېنزىيەسى). بارلىق خەت نۇسخىسىنىڭ ھوقۇقى ئەسلى ئاپتورىغا تەۋە.\n\nئەپ ئىستىسنا كودى: github.com/alimjan3x/uyfonts-android (MIT لىتسېنزىيەسى).</string>
+    <string name="license_note">خەت نۇسخىلىرى github.com/UyCode/uyfonts دىن (MIT لىتسېنزىيەسى)</string>
+    <string name="ok">بولىدۇ</string>
+    <string name="back">قايتىش</string>
+    <string name="source_ukij">UKIJ</string>
+    <string name="source_alkatip">ALKATIP</string>
+    <string name="source_other">باشقىلار</string>
+</resources>

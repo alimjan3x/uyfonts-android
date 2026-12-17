@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uyghur Fonts</string>
+    <string name="search_hint">Search font name</string>
+    <string name="filter_all">All</string>
+    <string name="filter_ukij">UKIJ</string>
+    <string name="filter_alkatip">ALKATIP</string>
+    <string name="filter_other">Others</string>
+    <string name="count_fonts">%1$d fonts</string>
+    <string name="preview_sample_short">ئۇيغۇرچە خەت نۇسخىلىرى</string>
+    <string name="preview_sample">ئۇيغۇر تىلى ۋە خەت نۇسخىلىرى\nئەسسالامۇ ئەلەيكۇم، بۇ بىر سىناق جۈملىسى.</string>
+    <string name="sample_hint">Type text to preview</string>
+    <string name="font_size">Font size</string>
+    <string name="dark_preview">Dark preview</string>
+    <string name="alphabet_title">Uyghur alphabet</string>
+    <string name="alphabet">ئا ئە ب پ ت ج چ خ د ر ز ژ س ش غ ف ق ك گ ڭ ل م ن ھ و ۇ ۋ ې ى ي</string>
+    <string name="font_info_title">Font information</string>
+    <string name="info_file">File</string>
+    <string name="info_format">Format</string>
+    <string name="info_size">Size</string>
+    <string name="info_source">Source</string>
+    <string name="export_font">Export font</string>
+    <string name="share_font">Share</string>
+    <string name="export_done">Exported to: %1$s</string>
+    <string name="export_failed">Export failed</string>
+    <string name="share_failed">Sharing failed</string>
+    <string name="load_failed">Unable to load this font</string>
+    <string name="about_title">About</string>
+    <string name="about_message">Uyghur Fonts is an offline browser for Uyghur typefaces: preview every font with your own text, inspect its glyphs and export or share the font file.\n\nFont source: github.com/UyCode/uyfonts (MIT License). All font copyrights belong to their original authors.\n\nApp source code: github.com/alimjan3x/uyfonts-android (MIT License).</string>
+    <string name="license_note">Fonts from github.com/UyCode/uyfonts (MIT License)</string>
+    <string name="ok">OK</string>
+    <string name="back">Back</string>
+    <string name="source_ukij">UKIJ</string>
+    <string name="source_alkatip">ALKATIP</string>
+    <string name="source_other">Other</string>
+</resources>

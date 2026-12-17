@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0E7C66</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="bg">#F5F7F5</color>
+    <color name="cardBg">#FFFFFF</color>
+    <color name="cardStroke">#E1E7E2</color>
+    <color name="textPrimary">#16211C</color>
+    <color name="textSecondary">#56655E</color>
+    <color name="textTertiary">#85938C</color>
+    <color name="previewBg">#FBFCFA</color>
+    <color name="previewText">#16211C</color>
+    <color name="previewBgDark">#101815</color>
+    <color name="previewTextDark">#EEF5F1</color>
+    <color name="searchBg">#FFFFFF</color>
+    <color name="divider">#E1E7E2</color>
+    <color name="accent">#C58B2A</color>
+    <color name="secondaryContainer">#D6EFE7</color>
+    <color name="onSecondaryContainer">#0B3B2F</color>
+</resources>
