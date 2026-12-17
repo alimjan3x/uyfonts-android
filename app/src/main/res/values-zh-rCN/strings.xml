@@ -7,13 +7,10 @@
     <string name="filter_alkatip">ALKATIP</string>
     <string name="filter_other">其他</string>
     <string name="count_fonts">共 %1$d 个字体</string>
-    <string name="preview_sample_short">维吾尔语字体预览</string>
-    <string name="preview_sample">ئۇيغۇر تىلى ۋە خەت نۇسخىلىرى\nئەسسالامۇ ئەلەيكۇم، بۇ بىر سىناق جۈملىسى.</string>
+    <string name="preview_sample">ياخشىمۇ! ئەلكاتىپ خەت نۇسخىسىنى ئىشلىتىشىڭىزنى قارىشى ئالىمىز.</string>
     <string name="sample_hint">输入预览文字</string>
     <string name="font_size">字号</string>
     <string name="dark_preview">深色预览</string>
-    <string name="alphabet_title">维吾尔字母表</string>
-    <string name="alphabet">ئا ئە ب پ ت ج چ خ د ر ز ژ س ش غ ف ق ك گ ڭ ل م ن ھ و ۇ ۋ ې ى ي</string>
     <string name="font_info_title">字体信息</string>
     <string name="info_file">文件</string>
     <string name="info_format">格式</string>
@@ -26,7 +23,7 @@
     <string name="share_failed">分享失败</string>
     <string name="load_failed">无法加载该字体</string>
     <string name="about_title">关于</string>
-    <string name="about_message">维吾尔字体是一款离线维吾尔字体浏览器：用自定义文字实时预览每种字体、查看维吾尔字母表，并可导出或分享字体文件。\n\n字体来源：github.com/UyCode/uyfonts（MIT 许可），字体版权归原作者所有。\n\n应用源码：github.com/alimjan3x/uyfonts-android（MIT 许可）。</string>
+    <string name="about_message">维吾尔字体是一款离线维吾尔字体浏览器：实时预览每种字体、调整字号，并可导出或分享字体文件。\n\n字体来源：github.com/UyCode/uyfonts（MIT 许可），字体版权归原作者所有。\n\n应用源码：github.com/alimjan3x/uyfonts-android（MIT 许可）。</string>
     <string name="license_note">字体来自 github.com/UyCode/uyfonts（MIT 许可）</string>
     <string name="ok">确定</string>
     <string name="back">返回</string>

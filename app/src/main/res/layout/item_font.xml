@@ -51,8 +51,8 @@
             android:includeFontPadding="false"
             android:layoutDirection="rtl"
             android:lineSpacingMultiplier="1.25"
-            android:maxLines="2"
-            android:text="@string/preview_sample_short"
+            android:maxLines="3"
+            android:text="@string/preview_sample"
             android:textColor="@color/textPrimary"
             android:textDirection="rtl"
             android:textSize="24sp" />

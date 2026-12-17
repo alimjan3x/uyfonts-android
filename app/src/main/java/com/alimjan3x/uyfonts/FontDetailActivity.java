@@ -27,7 +27,7 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.Locale;
 
-/** Font preview screen with custom sample text, size, alphabet and export/share. */
+/** Font preview screen with sample text, size and export/share. */
 public class FontDetailActivity extends AppCompatActivity {
 
     public static final String EXTRA_ASSET = "asset";
@@ -71,7 +71,6 @@ public class FontDetailActivity extends AppCompatActivity {
             Toast.makeText(this, R.string.load_failed, Toast.LENGTH_SHORT).show();
         } else {
             binding.previewText.setTypeface(typeface);
-            binding.alphabetText.setTypeface(typeface);
         }
 
         binding.sampleInput.setText(R.string.preview_sample);

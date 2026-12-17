@@ -53,7 +53,7 @@ public class FontAdapter extends RecyclerView.Adapter<FontAdapter.ViewHolder> {
                         + FontRepository.categoryLabel(context, item.category));
         Typeface typeface = FontTypefaces.get(context, item.assetPath);
         holder.binding.previewText.setTypeface(typeface != null ? typeface : Typeface.DEFAULT);
-        holder.binding.previewText.setText(R.string.preview_sample_short);
+        holder.binding.previewText.setText(R.string.preview_sample);
         holder.itemView.setOnClickListener(v -> listener.onFontClick(item));
     }
 
